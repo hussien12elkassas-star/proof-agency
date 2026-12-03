@@ -1,0 +1,3 @@
+
+/* Keep the converted social tab visually indistinguishable from the approved button */
+#tab-social { display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none; }

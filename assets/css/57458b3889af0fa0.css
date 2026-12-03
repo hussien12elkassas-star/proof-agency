@@ -1,0 +1,78 @@
+#proof-psd-stage{position:relative;aspect-ratio:1795/876;isolation:isolate;overflow:hidden;background:#190819}#proof-psd-stage img{display:block;position:absolute;max-width:none;height:auto;user-select:none;pointer-events:none;object-fit:fill;image-rendering:auto}#proof-psd-stage .back{left:-1.6156%;top:-22.2603%;width:109.247%;height:128.08%;z-index:1}#proof-psd-stage .ground{left:0;top:-8.7899%;width:100%;height:114.6119%;z-index:4}#proof-psd-stage .line{left:40.9471%;top:16.0959%;width:51.8106%;height:62.8995%;z-index:3}#proof-psd-stage .icon{left:61.9499%;top:44.9772%;width:27.6323%;height:38.6986%;z-index:5}#proof-psd-stage .bar-group{position:absolute;left:33.0362%;top:9.7032%;width:63.1198%;height:73.9726%;z-index:2;pointer-events:none}#proof-psd-stage .bar-part{position:absolute;top:0;height:100%;display:block;transform-origin:50% 100%}#proof-psd-stage .ui-header{left:0;top:0;width:100%;height:12.1005%;z-index:8}#proof-psd-stage .ui-left{left:0;top:13.5845%;width:42.7855%;height:58.7899%;z-index:9}#proof-psd-stage .ui-stats{left:11.6435%;top:80.0228%;width:75.2089%;height:17.3516%;z-index:10}#proof-psd-stage.art-only .ui{opacity:0!important;visibility:hidden}#proof-psd-stage .ground,#proof-psd-stage .line,#proof-psd-stage .icon,#proof-psd-stage .bar-part{will-change:opacity,transform,clip-path}#proof-psd-stage.playing .bar-part{animation:barEnter 900ms cubic-bezier(.19,.78,.23,1) both;animation-delay:calc(220ms + var(--n) * 60ms)}#proof-psd-stage.playing .line{animation:lineTrace 1270ms ease-in-out 790ms both}#proof-psd-stage.playing .icon{animation:iconArrival 780ms cubic-bezier(.16,.87,.24,1) 1360ms both}#proof-psd-stage.playing .ui-header{animation:quickFade 550ms ease-out both}#proof-psd-stage.playing .ui-left{animation:uiIn 600ms ease-out 190ms both}#proof-psd-stage.playing .ui-stats{animation:uiIn 650ms ease-out 1670ms both}
+@keyframes barEnter{from{opacity:0;transform:translateY(16%) scaleY(.87);clip-path:inset(100% 0 0 0)}60%{opacity:1}to{opacity:1;transform:translateY(0) scaleY(1);clip-path:inset(0 0 0 0)}}
+@keyframes lineTrace{from{opacity:0;clip-path:inset(0 100% 0 0)}6%{opacity:1}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes iconArrival{from{opacity:0;transform:translateY(19%) scale(.87);filter:blur(2px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes quickFade{from{opacity:0}to{opacity:1}}
+@keyframes uiIn{from{opacity:0;transform:translateY(2%)}to{opacity:1;transform:translateY(0)}}
+
+/* PROOF V25 approved PSD balanced motion: preserve original layer pixels */
+.page{overflow-x:clip}
+.page>.container:first-child{position:relative!important;z-index:16!important;background:transparent!important}
+.page>.container:first-child .header{background:transparent!important;position:relative!important;z-index:20!important}
+#top.proof-psd-hero{width:100vw!important;max-width:none!important;margin:-82px 0 0!important;padding:0!important;
+  min-height:0!important;height:auto!important;position:relative!important;overflow:hidden!important;
+  display:block!important;background:#210925!important;border:0!important;isolation:isolate;}
+#top.proof-psd-hero:before,#top.proof-psd-hero:after{display:none!important}
+#top #proof-psd-stage{width:100vw!important;max-width:none!important;min-width:0!important;height:auto!important;
+  aspect-ratio:1795/876!important;position:relative!important;margin:0!important;padding:0!important;
+  overflow:hidden!important;isolation:isolate;background:#16031c;}
+#top #proof-psd-stage .ui-header{display:none!important}
+#top .proof-psd-mobile-back{display:none!important}
+/* HTML elements remain as page translation data and for mobile/Arabic, while desktop EN uses pixel-perfect raster layout */
+#top.proof-psd-hero .hero-copy,#top.proof-psd-hero .hero-impact{display:none!important}
+#top .proof-psd-cta-hit{position:absolute;display:block;z-index:22;cursor:pointer;top:62.4%;height:7.5%;border-radius:50px;
+ background:transparent;color:transparent;text-decoration:none;}
+#top .proof-start-hit{left:5.6%;width:12.6%}
+#top .proof-results-hit{left:18.5%;width:13.2%}
+#top .proof-psd-cta-hit:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* Hover does not change visual elements; motion plays once only. */
+/* Desktop Arabic swaps only the typography/image slices, keeping PSD artwork untouched. */
+html[lang="ar"] #top #proof-psd-stage .ui-left,html[dir="rtl"] #top #proof-psd-stage .ui-left{display:none!important}
+html[lang="ar"] #top .hero-copy,html[dir="rtl"] #top .hero-copy{display:block!important;position:absolute!important;top:20%!important;
+ right:auto!important;left:5.5%!important;max-width:44%!important;width:44%!important;z-index:15!important;
+ opacity:1!important;transform:none!important;color:#fff!important;text-align:right!important;direction:rtl!important}
+html[lang="ar"] #top .hero-copy h1,html[dir="rtl"] #top .hero-copy h1{font-size:clamp(30px,3.5vw,52px)!important;line-height:1.16!important;letter-spacing:0!important}
+html[lang="ar"] #top .hero-copy .tagline,html[dir="rtl"] #top .hero-copy .tagline{font-size:clamp(12px,1.35vw,19px)!important;color:#eee!important}
+html[lang="ar"] #top .hero-copy h1 .accent,html[dir="rtl"] #top .hero-copy h1 .accent{color:#fb2d85!important;-webkit-text-fill-color:#fb2d85!important}
+html[lang="ar"] #top .proof-psd-cta-hit,html[dir="rtl"] #top .proof-psd-cta-hit{display:none!important}
+html[lang="ar"] #top .hero-copy .v22-actions,html[dir="rtl"] #top .hero-copy .v22-actions{display:flex!important;flex-wrap:wrap!important;gap:12px!important}
+html[lang="ar"] #top #proof-psd-stage .ui-stats,html[dir="rtl"] #top #proof-psd-stage .ui-stats{display:none!important}
+html[lang="ar"] #top .hero-impact,html[dir="rtl"] #top .hero-impact{display:grid!important;position:absolute!important;bottom:3%!important;
+ left:11.6%!important;width:75.2%!important;z-index:17!important;transform:none!important;opacity:1!important;min-height:15%!important;max-width:none!important;margin:0!important;
+ border:1px solid #f45ea0!important;border-radius:25px!important;backdrop-filter:blur(10px)!important;background:linear-gradient(105deg,#421034d9,#3b0a31d9)!important}
+/* Mobile: keep the actual graphic moving but render readable live HTML text and statistics */
+@media(max-width:700px){
+ .page>.container:first-child{height:68px!important}
+ .page>.container:first-child .header{height:68px!important;min-height:68px!important}
+ #top.proof-psd-hero{height:770px!important;min-height:770px!important;margin-top:-68px!important;
+  background:radial-gradient(ellipse 75% 50% at 65% 58%,#7d094ecf,transparent 85%),linear-gradient(115deg,#1a0624,#2d0629)!important;}
+ #top .proof-psd-mobile-back{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;z-index:0!important;pointer-events:none!important}
+ #top #proof-psd-stage .back{display:none!important}
+ #top #proof-psd-stage{background:transparent!important;position:absolute!important;width:950px!important;height:464px!important;aspect-ratio:1795/876!important;
+  left:calc(50% - 655px)!important;top:235px!important;margin:0!important;transform:none!important;}
+ #top #proof-psd-stage .ui-left,#top #proof-psd-stage .ui-stats{display:none!important}
+ #top.proof-psd-hero .hero-copy{display:block!important;position:absolute!important;z-index:25!important;top:95px!important;
+   left:5%!important;right:5%!important;width:90%!important;max-width:90%!important;opacity:1!important;transform:none!important;
+   padding:0!important;color:#fff!important;direction:ltr!important;text-align:left!important;}
+ #top .hero-copy h1{font-size:clamp(31px,8.2vw,48px)!important;line-height:1.06!important;letter-spacing:-1.2px!important;
+   max-width:100%!important;margin:20px 0 14px!important}
+ #top .hero-copy h1 .accent{white-space:nowrap!important;font-size:.95em!important}
+ #top .hero-copy .kicker{margin-top:0!important;margin-bottom:7px!important;font-size:9px!important}
+ #top .hero-copy .tagline{margin:0!important;font-size:12px!important;line-height:1.5!important;max-width:90%!important}
+ #top .hero-copy .v22-actions{display:flex!important;gap:7px!important;margin-top:14px!important}
+ #top .hero-copy .v22-actions a{font-size:10px!important;padding:9px 13px!important;min-height:39px!important;white-space:nowrap}
+ #top .proof-psd-cta-hit{display:none!important}
+ #top.proof-psd-hero .hero-impact{display:grid!important;position:absolute!important;z-index:26!important;
+  left:3%!important;bottom:19px!important;width:94%!important;max-width:94%!important;min-height:78px!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important;
+  transform:none!important;opacity:1!important;border-radius:17px!important;background:#3c0c32dd!important;
+  border:1px solid #eb4d9a!important;box-shadow:0 0 20px #fe35802a!important;padding:12px 5px!important}
+ #top .hero-impact .impact{min-width:0!important;width:auto!important;padding:0 2px!important;border-right:1px solid #a44a7b80!important}#top .hero-impact .impact:last-child{border-right:0!important}#top .hero-impact .impact strong{font-size:clamp(13px,3.6vw,20px)!important;white-space:nowrap!important}
+ #top .hero-impact .impact small{font-size:7.5px!important;white-space:nowrap!important}
+ html[lang="ar"] #top.proof-psd-hero .hero-copy,html[dir="rtl"] #top.proof-psd-hero .hero-copy{direction:rtl!important;
+  left:5%!important;right:5%!important;text-align:right!important;width:90%!important;max-width:90%!important;top:95px!important;}
+ html[lang="ar"] #top .hero-copy h1,html[dir="rtl"] #top .hero-copy h1{font-size:clamp(29px,7.6vw,42px)!important}
+ html[lang="ar"] #top .hero-copy .tagline,html[dir="rtl"] #top .hero-copy .tagline{font-size:12px!important}
+ html[lang="ar"] #top .hero-impact,html[dir="rtl"] #top .hero-impact{bottom:19px!important;left:3%!important;width:94%!important;min-height:78px!important}
+}
+@media(prefers-reduced-motion:reduce){#top #proof-psd-stage.playing .bar-part,#top #proof-psd-stage.playing .line,
+ #top #proof-psd-stage.playing .icon,#top #proof-psd-stage.playing .ui{animation:none!important;opacity:1!important;transform:none!important;clip-path:none!important}}

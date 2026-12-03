@@ -1,0 +1,9 @@
+
+/* PROOF V27: Homepage image hand stays behind the exact lower edge of showcase buttons. */
+.proof-v10 .reference-hero .proof-v10-hand{clip-path:inset(0 0 var(--proof-hand-bottom-cut,3px) 0)}
+.proof-v10 .reference-footer .proof-cta-bg{filter:brightness(1.115) saturate(1.18)!important}
+.proof-v10 .reference-footer .proof-cta-canvas:after{content:"";position:absolute;z-index:1;pointer-events:none;inset:0;background:radial-gradient(ellipse 23% 53% at 30% 53%,rgba(255,43,160,.24),rgba(238,43,140,.08) 48%,transparent 86%);mix-blend-mode:screen}
+.proof-v10 .reference-footer .proof-cta-words{z-index:3}
+.proof-v10 .reference-footer .proof-wa-home{color:#fff;display:inline-flex;align-items:center;justify-content:center;border:0;border-bottom:1px solid #ff77b8;background:transparent;letter-spacing:0;font-weight:800;cursor:pointer;text-decoration:none;min-height:45px;margin:0}
+.proof-v10 .reference-footer .proof-wa-home:hover{color:#ffb1d5;border-bottom-color:#fff}
+@media(max-width:699px){.proof-v10 .reference-hero .proof-v10-hand{clip-path:none}}

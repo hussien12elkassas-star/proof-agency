@@ -1,0 +1,5 @@
+
+#proof-about-view{position:fixed;inset:0;z-index:9999;background:#241027;display:none}
+#proof-about-view.is-open{display:block}
+#proof-about-frame{display:block;width:100%;height:100%;border:0;background:#241027}
+body.proof-about-open{overflow:hidden!important}

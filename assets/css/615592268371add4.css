@@ -1,0 +1,32 @@
+
+/* V14: Matching compact V13 homepage footer. Existing gallery/CTA untouched. */
+.site>.proof-social-footer.footer{position:relative;z-index:2;width:100%;max-width:none;margin:0;box-sizing:border-box;display:block;
+ padding:clamp(18px,1.35vw,28px) 5.7% clamp(14px,1.65vw,26px);
+ border-top:1px solid rgba(255,255,255,.16);
+ background:linear-gradient(110deg,#2c1532,#371638 49%,#2c1533);color:#fff;font-family:Arial,Helvetica,sans-serif}
+.proof-social-footer-row{display:flex;align-items:center;justify-content:space-between;gap:clamp(18px,2.1vw,38px);min-height:76px}
+.proof-social-footer .footer-logo{display:block;width:11.2%;flex:0 0 11.2%;min-width:130px}
+.proof-social-footer .footer-logo img{display:block;width:100%;height:auto;object-fit:contain}
+.proof-social-footer .footer-nav{display:flex;gap:clamp(14px,2.3vw,44px);align-items:center;justify-content:center;flex-wrap:wrap;font-weight:700;font-size:clamp(12px,.9vw,17px)}
+.proof-social-footer .footer-nav a{white-space:nowrap;transition:color .2s ease}
+.proof-social-footer .footer-nav a:hover,.proof-social-footer .footer-nav a:focus-visible{color:#f263a0}
+.proof-social-footer .footer-socials{display:flex;gap:clamp(10px,1.3vw,24px);align-items:center;color:white;flex-shrink:0}
+.proof-social-footer .footer-socials span{display:inline-flex;align-items:center;justify-content:center;cursor:default}
+.proof-social-footer .footer-socials svg{width:clamp(17px,1.35vw,22px);height:clamp(17px,1.35vw,22px);fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.proof-social-footer .footer-socials svg rect,.proof-social-footer .footer-socials svg circle{vector-effect:non-scaling-stroke}
+.proof-social-footer-copy{font-size:11px;color:#c2a9bd;text-align:right;margin-top:6px}
+@media(max-width:850px){
+ .proof-social-footer-row{flex-wrap:wrap;justify-content:space-between;row-gap:18px}
+ .proof-social-footer .footer-logo{width:150px;flex-basis:150px}
+ .proof-social-footer .footer-nav{order:3;flex:1 0 100%;justify-content:center;gap:clamp(12px,3vw,28px)}
+ .proof-social-footer-copy{text-align:center;margin-top:14px}
+}
+@media(max-width:480px){
+ .site>.proof-social-footer.footer{padding:22px 20px 25px}
+ .proof-social-footer-row{min-height:0;gap:15px}
+ .proof-social-footer .footer-logo{width:120px;min-width:120px;flex-basis:120px}
+ .proof-social-footer .footer-nav{font-size:12px;column-gap:16px;row-gap:9px}
+ .proof-social-footer .footer-socials{gap:12px}
+ .proof-social-footer-copy{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.proof-social-footer .footer-nav a{transition:none}}

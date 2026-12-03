@@ -1,0 +1,74 @@
+
+/* ========================================================
+ PROOF V9 — full-bleed About + Balanced motion
+ Kept existing design, artwork, type and copy unchanged.
+ ======================================================== */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+.scene,.proof-additions,.proof-about-cta,.proof-about-footer{
+ width:100%!important;max-width:none!important;margin-left:0!important;margin-right:0!important;
+}
+.scene{box-shadow:none!important}
+/* Keep original centered desktop content positions while making its artwork full-bleed. */
+@media(min-width:1501px){
+ .scene{aspect-ratio:auto!important;height:2250px!important;min-height:2250px!important;
+ background-size:100% 100%!important;background-position:top center!important}
+ .scene .nav{left:calc(50% - 654px)!important;right:calc(50% - 675px)!important;top:42.75px!important;height:73.13px!important}
+ .scene .who{left:calc(50% - 649.5px)!important;top:182.25px!important;width:756px!important}
+ .scene .why{left:calc(50% - 57px)!important;top:1161px!important;width:738px!important}
+ .scene .nav-links{font-size:21px}
+ .scene .copy p{font-size:23px}
+ .scene .who h1{font-size:86px}
+ .scene .statement{font-size:44px}
+ .scene .why-heading h2{font-size:75px}
+ .scene .feature h3{font-size:30px}
+ .scene .feature p{font-size:20px}
+ .proof-additions{padding-left:max(6.4%,calc((100% - 1300px)/2));padding-right:max(6.4%,calc((100% - 1300px)/2))}
+ .proof-about-footer{padding-left:max(6.4%,calc((100% - 1300px)/2));padding-right:max(6.4%,calc((100% - 1300px)/2))}
+}
+/* Balanced: 650ms appear, 24px travel, 130ms stagger. Animation is opt-in in JS. */
+html.proof-motion-ready [data-proof-reveal]{
+ opacity:0;transform:translate3d(0,24px,0);filter:blur(1px);
+ transition:opacity .65s cubic-bezier(.22,.75,.2,1),
+ transform .65s cubic-bezier(.22,.75,.2,1),
+ filter .65s ease;
+ transition-delay:var(--reveal-delay,0ms);
+}
+html.proof-motion-ready [data-proof-reveal="left"]{transform:translate3d(-24px,0,0)}
+html.proof-motion-ready [data-proof-reveal="right"]{transform:translate3d(24px,0,0)}
+html.proof-motion-ready [data-proof-reveal="scale"]{transform:translate3d(0,14px,0) scale(.97)}
+html.proof-motion-ready [data-proof-reveal].proof-visible{
+ opacity:1;transform:translate3d(0,0,0) scale(1);filter:blur(0);
+}
+/* Premium, low-amplitude hover: maintain positions, icon contours and text layout. */
+.proof-additions .industry-card{
+ transition:transform .32s cubic-bezier(.2,.65,.25,1),filter .32s ease;
+}
+.proof-additions .industry-card:hover,.proof-additions .industry-card:focus-visible{
+ transform:translateY(-5px);
+ filter:drop-shadow(0 9px 16px rgba(162,12,90,.25));
+}
+.value-icon{transition:box-shadow .3s ease,transform .3s ease}
+.value-item:hover .value-icon,.value-item:focus-within .value-icon{
+ transform:translateY(-2px) scale(1.025);
+ box-shadow:inset 0 0 18px rgba(240,43,113,.3),0 0 22px rgba(240,43,113,.24);
+}
+.value-icon svg{transition:transform .3s ease}
+.value-item:hover .value-icon svg{transform:rotate(2deg) scale(1.04)}
+.feature-symbol{transition:transform .3s ease,box-shadow .3s ease}
+.feature:hover .feature-symbol{transform:translateY(-3px);box-shadow:inset 0 0 18px #b52b6e66,0 0 19px #e51d6875}
+.start-cta{transition:transform .3s ease,box-shadow .3s ease,background .2s ease}
+.start-cta:hover{box-shadow:0 6px 22px rgba(255,97,165,.24)}
+.start-cta span:last-child{display:inline-block;transition:transform .28s ease}
+.start-cta:hover span:last-child{transform:translate(3px,-3px)}
+/* Parallax applies exclusively to decorative CTA background, never to text. */
+@media(min-width:740px){
+ .proof-about-cta{background-position:50% calc(50% + var(--proof-cta-parallax,0px))!important}
+}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ html.proof-motion-ready [data-proof-reveal]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}
+ .proof-additions .industry-card,.value-icon,.value-icon svg,.feature-symbol,.start-cta,.start-cta span:last-child{
+ transition:none!important;transform:none!important
+ }
+ .proof-about-cta{background-position:center center!important}
+}

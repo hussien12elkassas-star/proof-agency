@@ -1,0 +1,26 @@
+
+/* Only move the existing four-counter strip a few pixels down. No hero resize or content reflow. */
+.proof-content-gradient .hero-static-approved {
+  overflow:visible!important;
+  z-index:2;
+}
+.proof-content-gradient .hero-static-approved .hero-impact {
+  bottom:-10px!important;
+  z-index:30!important;
+  border-radius:16px!important;
+  border-bottom:1px solid rgba(255,107,177,.92)!important;
+  box-shadow:0 3px 16px rgba(239,51,132,.17),inset 0 -3px 9px rgba(246,76,141,.13)!important;
+}
+/* Extend the visual handoff gradually through the lower part of the hero artwork. */
+.proof-content-gradient .hero-static-approved .hero-final-background {
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 82%,rgba(0,0,0,.94) 86%,rgba(0,0,0,.74) 91%,rgba(0,0,0,.42) 95%,rgba(0,0,0,.13) 98%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 82%,rgba(0,0,0,.94) 86%,rgba(0,0,0,.74) 91%,rgba(0,0,0,.42) 95%,rgba(0,0,0,.13) 98%,transparent 100%)!important;
+}
+.proof-content-gradient #industries{position:relative;z-index:1}
+@media(max-width:700px){
+  .proof-content-gradient .hero-static-approved .hero-impact {bottom:-7px!important;border-radius:13px!important;}
+  .proof-content-gradient .hero-static-approved .hero-final-background {
+    -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 83%,rgba(0,0,0,.84) 89%,rgba(0,0,0,.42) 95%,transparent 100%)!important;
+    mask-image:linear-gradient(to bottom,#000 0%,#000 83%,rgba(0,0,0,.84) 89%,rgba(0,0,0,.42) 95%,transparent 100%)!important;
+  }
+}

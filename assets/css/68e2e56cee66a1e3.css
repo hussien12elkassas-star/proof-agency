@@ -1,0 +1,120 @@
+/* ===== V12: approved corrections only, preserve 05.psd artwork and V11 motion ===== */
+/* Header is now part of the hero composition rather than its own colored stripe. */
+#top>.header{
+  position:absolute!important;top:0!important;left:0!important;right:0!important;z-index:50!important;
+  width:100%!important;max-width:1920px!important;height:90px!important;min-height:90px!important;
+  margin:0!important;padding-inline:clamp(22px,4.6vw,90px)!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+  display:grid!important;grid-template-columns:220px minmax(0,1fr) auto!important;
+  align-items:center!important;direction:ltr!important;
+}
+#top>.header .brand{width:190px!important}
+#top>.header .brand img{width:190px!important;height:72px!important}
+#top>.header .nav{gap:clamp(18px,2vw,36px)!important;font-size:15px!important}
+#top>.header .actions{gap:23px!important}
+#top>.header .outline{background:#fffaff!important;color:#230c2c!important;min-width:210px!important;border:0!important}
+/* Keep original Photoshop hero geometry, overlay header on its own backdrop. */
+#top>.hero{direction:ltr!important}
+#top>.hero .hero-body{direction:ltr!important}
+html[lang='ar'] #top>.hero .hero-body{
+  width:44%!important;max-width:820px!important;margin:0 0 0 5%!important;
+  padding:0!important;direction:rtl!important;text-align:right!important;
+  transform:none!important;inset:auto!important;
+}
+html[lang='ar'] #top>.hero h1{
+  font-size:clamp(33px,3.48vw,67px)!important;line-height:1.24!important;
+  max-width:100%!important;overflow-wrap:normal!important;
+}
+html[lang='ar'] #top>.hero p{max-width:100%!important;line-height:1.7!important}
+/* Elevate the ten articles, and the trailing panels, without resizing any PSD layer. */
+#top{--proof-v12-lift:calc(var(--psd-width) * .0520833333);margin-bottom:calc(-1 * var(--proof-v12-lift))!important}
+#top>.feature{top:calc(23.00253% - var(--psd-width) * .0375)!important}
+#top>#cards{top:calc(37.8760% - var(--proof-v12-lift))!important}
+#top>.trending{top:calc(80.3822% - var(--proof-v12-lift))!important}
+#top>.cta{top:calc(87.9553% - var(--proof-v12-lift))!important}
+/* Category buttons moved to the editorial zone between featured and first row. */
+#top>.blog-filterbar{
+  position:absolute!important;left:3.38542%!important;width:93.17708%!important;
+  top:calc(34.170% - var(--psd-width) * .0375 + var(--psd-width) * .0125)!important;
+  z-index:12!important;margin:0!important;padding:0!important;
+  display:flex!important;justify-content:flex-start!important;align-items:center!important;
+  pointer-events:auto!important;
+}
+#top>.blog-filterbar .filters{
+  display:flex!important;flex-wrap:wrap!important;gap:10px!important;
+  align-items:center!important;margin:0!important;padding:0!important;direction:ltr!important;
+}
+#top>.blog-filterbar .filters button{
+  font-size:clamp(10px,.73vw,14px)!important;min-height:41px!important;
+  padding:9px 17px!important;white-space:nowrap!important;
+}
+html[lang='ar'] #top>.blog-filterbar{justify-content:flex-start!important;direction:rtl!important}
+html[lang='ar'] #top>.blog-filterbar .filters{direction:rtl!important}
+/* Arabic CTA copy remains left of the physical hand, with its own RTL text alignment. */
+#top>.cta>.container{direction:ltr!important;justify-content:flex-start!important}
+html[lang='ar'] #top>.cta .cta-copy{
+  width:41%!important;max-width:730px!important;
+  position:relative!important;left:auto!important;right:auto!important;
+  margin:0 0 0 5%!important;padding:0!important;
+  direction:rtl!important;text-align:right!important;
+  align-self:center!important;transform:none!important;
+}
+html[lang='ar'] #top>.cta h2{
+  font-size:clamp(32px,3.4vw,65px)!important;
+  line-height:1.2!important;max-width:100%!important;
+}
+html[lang='ar'] #top>.cta p{max-width:100%!important;line-height:1.65!important}
+/* No image mirroring in Arabic: the arrow and PROOF logo keep their original form. */
+html[lang='ar'] #top>.cta .cta-hand{left:68.02083%!important;right:auto!important;transform:none!important}
+/* Responsive editorial flow: no absolute desktop spacing on tablet/mobile. */
+@media(max-width:1023px){
+  #top{margin-bottom:0!important}
+  #top>.header{position:relative!important;flex:none!important;order:-1!important;
+    min-height:86px!important;height:auto!important;padding:12px 18px!important;
+    display:flex!important;flex-wrap:wrap!important;gap:12px!important;
+    background:transparent!important;z-index:60!important}
+  #top>.header .brand,#top>.header .brand img{width:145px!important;height:auto!important}
+  #top>.header .nav{order:3!important;width:100%!important;justify-content:center!important;
+    gap:clamp(10px,2.2vw,22px)!important;font-size:11px!important}
+  #top>.header .actions{margin-left:auto!important;gap:10px!important}
+  #top>.header .outline{min-width:0!important;font-size:11px!important;padding:9px 12px!important}
+  #top>.hero{margin-top:-110px!important;padding-top:115px!important;box-sizing:border-box!important;
+    height:clamp(500px,84vw,680px)!important;z-index:1!important;direction:ltr!important}
+  #top>.hero .hero-body,html[lang='ar'] #top>.hero .hero-body{
+    position:relative!important;width:89%!important;max-width:560px!important;
+    margin:0!important;padding:25px 22px!important;inset:auto!important;
+  }
+  html[lang='ar'] #top>.hero h1{font-size:clamp(30px,5vw,52px)!important}
+  #top>.feature{margin-top:-34px!important;z-index:4!important}
+  #top>.blog-filterbar{position:relative!important;left:auto!important;top:auto!important;
+    flex:none!important;order:2!important;width:calc(100% - 36px)!important;
+    margin:0 18px 20px!important;justify-content:flex-start!important;z-index:5!important}
+  html[lang='ar'] #top>.blog-filterbar{justify-content:flex-start!important}
+  #top>.blog-filterbar .filters{gap:9px!important}
+  #top>#cards{order:3!important}
+  #top>.no-results{order:4!important}
+  #top>.trending{order:5!important}
+  #top>.cta{order:6!important}
+  #top>.cta>.container{direction:ltr!important}
+  html[lang='ar'] #top>.cta .cta-copy{width:60%!important;max-width:560px!important;
+    margin-left:5%!important;align-self:center!important}
+  html[lang='ar'] #top>.cta h2{font-size:clamp(30px,4.9vw,48px)!important}
+}
+@media(max-width:600px){
+ #top>.header{min-height:96px!important;padding:9px 14px!important;gap:5px!important}
+ #top>.header .brand,#top>.header .brand img{width:125px!important;height:auto!important}
+ #top>.header .nav{font-size:10px!important;gap:10px!important}
+ #top>.header .actions{gap:7px!important}
+ #top>.hero{margin-top:-112px!important;height:505px!important;padding-top:123px!important}
+ #top>.hero .hero-body,html[lang='ar'] #top>.hero .hero-body{
+    padding:14px 18px!important;width:100%!important;max-width:100%!important}
+ html[lang='ar'] #top>.hero h1{font-size:clamp(29px,7vw,41px)!important}
+ #top>.feature{margin-top:-18px!important;margin-bottom:16px!important}
+ #top>.blog-filterbar{width:calc(100% - 28px)!important;margin:0 14px 18px!important}
+ #top>.blog-filterbar .filters{gap:7px!important;justify-content:flex-start!important}
+ html[lang='ar'] #top>.blog-filterbar .filters{justify-content:flex-start!important}
+ #top>.blog-filterbar .filters button{min-height:34px!important;padding:7px 11px!important;font-size:10px!important}
+ html[lang='ar'] #top>.cta .cta-copy{width:90%!important;margin-left:5%!important;
+   padding-top:25px!important;align-self:flex-start!important}
+ html[lang='ar'] #top>.cta h2{font-size:clamp(31px,8vw,42px)!important;max-width:95%!important}
+}

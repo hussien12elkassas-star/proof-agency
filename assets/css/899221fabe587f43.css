@@ -1,0 +1,29 @@
+
+/* The uploaded gradient is one full-bleed background, behind Hero through the reporting content only.
+   Header and CTA intentionally remain outside this layer. Never use an overlay box on top of the Hero copy. */
+.proof-content-gradient {
+  position:relative; width:100%; isolation:isolate;
+  background-color:#47234a;
+  background-image:url("/assets/images/a9f2481b0fcccf9492eb.png");
+  background-repeat:no-repeat; background-position:center center;
+  background-size:100% 100%;
+}
+.proof-content-gradient>.hero-static-approved{position:relative;}
+/* Only the hero IMAGE fades to reveal the very same gradient behind it.
+   The approved text, board, and counters retain their exact positions. */
+.proof-content-gradient .hero-static-approved .hero-final-background {
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 91%,rgba(0,0,0,.75) 95%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 91%,rgba(0,0,0,.75) 95%,transparent 100%)!important;
+}
+.proof-content-gradient .hero-static-approved .hero-impact{z-index:5}
+.proof-content-gradient #industries,.proof-content-gradient #case-studies,.proof-content-gradient .reporting {background-color:transparent!important;background-image:none!important;}
+.proof-content-gradient #industries::before,.proof-content-gradient #industries::after{box-shadow:none!important}
+/* The optional proof-readiness statement is not a public KPI caption. */
+.proof-content-gradient .metrics-disclaimer{display:none!important}
+/* Preserve the reference image and its positioning at responsive sizes. */
+@media(max-width:700px){
+ .proof-content-gradient .hero-static-approved .hero-final-background{
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 87%,rgba(0,0,0,.9) 92%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 87%,rgba(0,0,0,.9) 92%,transparent 100%)!important;
+ }
+}

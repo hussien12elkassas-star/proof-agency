@@ -1,0 +1,16 @@
+
+/* V34: Prevent a one-frame visible hand/icon before the V10 entrance runs. */
+body.proof-v10 .reference-hero .proof-v10-hand.v34-hand-pending,
+body.proof-v10 .mobile-hero .proof-v10-mobile-hand.v34-hand-pending {
+  opacity:0!important;
+  transform:translate3d(0,84px,0)!important;
+  animation:none!important;
+  pointer-events:none!important;
+}
+@media (prefers-reduced-motion: reduce) {
+  body.proof-v10 .reference-hero .proof-v10-hand.v34-hand-pending,
+  body.proof-v10 .mobile-hero .proof-v10-mobile-hand.v34-hand-pending {
+    opacity:1!important;
+    transform:none!important;
+  }
+}

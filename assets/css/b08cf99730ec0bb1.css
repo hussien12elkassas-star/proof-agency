@@ -1,0 +1,35 @@
+/* PROOF V17 — approved layout updates only */
+.hero.hero-layered{position:relative;display:grid;grid-template-columns:48% 52%;grid-template-rows:minmax(315px,auto) auto;min-height:510px;align-content:center;gap:0;padding-top:28px;padding-bottom:39px;isolation:isolate;overflow:visible}
+.hero-layered .hero-background-layer{position:absolute;z-index:-2;top:-6%;bottom:-6%;left:50%;width:100vw;transform:translateX(-50%);background-position:center;background-size:cover;opacity:.69;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 83%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 9%,#000 83%,transparent)}
+.hero-layered .hero-copy{align-self:center;grid-column:1;grid-row:1}
+.hero-layered .hero-art{grid-column:2;grid-row:1;height:326px;align-self:center;overflow:visible;position:relative;z-index:1}
+.hero-layered .hero-art::before{background:radial-gradient(ellipse,rgba(255,36,135,.22),transparent 70%)}
+.hero-layered .hero-foreground{width:min(108%,680px);height:auto;max-width:none;object-fit:contain;-webkit-mask-image:none;mask-image:none;filter:drop-shadow(0 8px 21px rgba(255,28,125,.2));animation:heroLayerRise .95s cubic-bezier(.17,.8,.26,1) both,heroLayerFloat 8s ease-in-out 1s infinite;will-change:transform}
+@keyframes heroLayerRise{from{opacity:0;transform:translateY(42px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes heroLayerFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.hero-layered .hero-impact{grid-column:1/-1;grid-row:2;justify-self:center;width:min(670px,72%);margin:22px auto 0;min-height:0;padding:9px 7px;border-radius:16px;box-shadow:0 0 11px rgba(255,48,149,.11),inset 0 -3px 8px rgba(252,38,133,.1);background:linear-gradient(90deg,rgba(97,14,66,.57),rgba(46,7,47,.76),rgba(101,14,67,.6))}
+.hero-layered .hero-impact .impact{padding:0 4px}
+.hero-layered .hero-impact .impact strong{font-size:clamp(17px,2.0vw,27px);letter-spacing:-.4px}
+.hero-layered .hero-impact .impact small{font-size:clamp(8px,.85vw,11px);margin-top:1px}
+.hero-layered .hero-impact .impact + .impact::before{top:12%;height:76%;opacity:.8}
+/* keep three cards in a vertical stack, preserving their art */
+#industries .industry-list{display:grid;grid-template-columns:1fr;gap:24px}
+#industries .industry{grid-template-columns:36% 64%;min-height:194px}
+#industries .industry-image{height:194px;min-height:194px}
+#industries .industry-copy{padding:17px 34px}
+#industries .industry h3{font-size:clamp(27px,2.6vw,35px)}
+#industries .industry p{font-size:13px;line-height:1.4}
+#industries .metric-pills{gap:11px;align-items:stretch;margin-top:13px}
+#industries .metric-pills .industry-metric{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:8px 15px;min-width:123px;max-width:215px;border-radius:11px;box-shadow:inset 0 0 10px rgba(255,50,141,.09)}
+#industries .industry-metric strong{font-size:20px;line-height:1.05;color:white;font-weight:850;white-space:nowrap}
+#industries .industry-metric small{font-size:10px;color:#efd1e3;white-space:nowrap}
+#industries .metrics-disclaimer{font-size:11px;line-height:1.5;color:#e6b2d0;opacity:.88;margin:14px 2px 0}
+/* real-proof galleries */
+.report-evidence .evidence-count{display:block;text-align:center;color:#ffc4e0;font-size:10px;margin-top:2px}
+.proof-thumbnails{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 5px}
+.proof-thumb{width:84px;height:56px;display:block;border:1px solid #9b477f;border-radius:8px;overflow:hidden;padding:2px;background:#2e102e;cursor:pointer;opacity:.65;transition:opacity .2s,border-color .2s}
+.proof-thumb.active,.proof-thumb:hover{opacity:1;border-color:#ff438c}
+.proof-thumb img{width:100%;height:100%;object-fit:contain;background:#fff;border-radius:5px}
+@media(max-width:900px){.hero-layered .hero-impact{width:min(610px,83%)}#industries .metric-pills .industry-metric{min-width:105px;padding:8px 11px}}
+@media(max-width:700px){.hero.hero-layered{display:flex;flex-direction:column;min-height:0;padding:33px 0 40px;gap:0}.hero-layered .hero-copy{align-self:stretch}.hero-layered .hero-art{height:235px;margin-top:9px;align-self:center;width:100%}.hero-layered .hero-foreground{width:112%;max-width:112%}.hero-layered .hero-impact{width:100%;margin-top:9px;padding:10px 2px;border-radius:13px;grid-template-columns:repeat(4,minmax(0,1fr))}.hero-layered .hero-impact .impact strong{font-size:clamp(15px,4vw,20px)}.hero-layered .hero-impact .impact small{font-size:9px}.hero-layered .hero-background-layer{top:-7%;bottom:-7%;left:50%;width:100vw}.industries{padding-top:22px}#industries .industry-list{gap:17px}#industries .industry{grid-template-columns:1fr;min-height:0}#industries .industry-image{height:164px;min-height:0}#industries .industry-copy{padding:21px}#industries .industry h3{font-size:25px}#industries .metric-pills{gap:7px}#industries .metric-pills .industry-metric{min-width:0;flex:1 1 28%;padding:8px 8px}#industries .industry-metric strong{font-size:15px}#industries .industry-metric small{font-size:8px;white-space:normal}.proof-thumb{width:69px;height:51px}}
+@media(prefers-reduced-motion:reduce){.hero-layered .hero-foreground{animation:none}}

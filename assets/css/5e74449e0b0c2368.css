@@ -1,0 +1,33 @@
+
+
+/* PROOF Campaign Results V18 — approved layered hero; animation once, never floating */
+.hero.hero-layered.hero-cinema{grid-template-columns:45% 55%;grid-template-rows:minmax(350px,auto) auto;min-height:553px;padding-top:19px;padding-bottom:44px}
+.hero-cinema .hero-background-layer{z-index:-2;left:50%;width:100vw;top:-6%;bottom:-11%;background-position:center 52%;background-size:cover;opacity:.66;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,black 14%,black 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,black 14%,black 80%,transparent 100%)}
+.hero-cinema .hero-art.motion-art{grid-column:2;grid-row:1;display:block;height:auto;min-height:360px;aspect-ratio:1672/941;align-self:center;isolation:isolate;overflow:visible;perspective:none}
+.hero-cinema .hero-art.motion-art::before{z-index:-1;inset:8% 0;background:radial-gradient(ellipse at 57% 60%,rgba(255,34,139,.21),transparent 70%);filter:blur(14px)}
+.hero-motion-stage{position:absolute;width:115%;max-width:775px;aspect-ratio:1672/941;left:50%;top:49%;transform:translate(-50%,-50%);overflow:visible}
+.motion-board-stack{position:absolute;inset:0;will-change:transform,opacity}
+.motion-board-image,.motion-charts{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.motion-charts{overflow:visible}
+.motion-heading{font:italic 700 51px Inter,Arial,sans-serif;fill:#fff5fc;paint-order:stroke;stroke:#6a2758;stroke-width:2px;letter-spacing:-1px}
+.motion-subheading{font:700 25px Inter,Arial,sans-serif;letter-spacing:4px;fill:#edb8d9}
+.motion-bar{fill:url(#motionBarGradient);stroke:rgba(255,210,238,.65);stroke-width:2px;filter:drop-shadow(0 0 13px rgba(252,44,142,.55));transform-box:fill-box;transform-origin:center bottom}
+.motion-trend-glow,.motion-trend{filter:drop-shadow(0 0 7px rgba(255,44,143,.70));stroke-dasharray:1000;stroke-dashoffset:0}
+.motion-arrow{filter:drop-shadow(0 0 12px rgba(255,65,154,.7))}
+.motion-approved-icon{position:absolute;left:-4%;bottom:7%;width:38%;height:auto;z-index:4;object-fit:contain;pointer-events:none;filter:drop-shadow(0 15px 19px rgba(27,0,32,.40));will-change:transform,opacity}
+@keyframes proofBoardEnter{0%{opacity:0;transform:translateY(97px) scale(.965)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes proofBarUp{0%{opacity:0;transform:scaleY(.02)}100%{opacity:1;transform:scaleY(1)}}
+@keyframes proofLineDraw{0%{opacity:0;stroke-dashoffset:1000}12%{opacity:1}100%{opacity:1;stroke-dashoffset:0}}
+@keyframes proofTextAppear{0%{opacity:0;transform:translateY(16px)}100%{opacity:1;transform:translateY(0)}}
+@keyframes proofIconPop{0%{opacity:0;transform:translateY(37px) scale(.38)}66%{opacity:1;transform:translateY(-10px) scale(1.09)}83%{transform:translateY(2px) scale(.98)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.motion-run .motion-board-stack{animation:proofBoardEnter 900ms cubic-bezier(.19,.8,.28,1) both}
+.motion-run .motion-labels{animation:proofTextAppear 550ms 620ms both}
+.motion-run .motion-bar{animation:proofBarUp 760ms cubic-bezier(.19,.93,.2,1) var(--delay) both}
+.motion-run .motion-trend,.motion-run .motion-trend-glow{animation:proofLineDraw 1150ms cubic-bezier(.16,.76,.22,1) 1050ms both}
+.motion-run .motion-arrow{animation:proofTextAppear 320ms 1960ms both}
+.motion-run .motion-approved-icon{animation:proofIconPop 540ms cubic-bezier(.2,.82,.2,1) 1880ms both}
+/* No hover bob, floating, parallax, or infinite animations */
+@media(max-width:1050px){.hero.hero-layered.hero-cinema{grid-template-columns:49% 51%}.hero-motion-stage{width:123%}}
+@media(max-width:700px){.hero.hero-layered.hero-cinema{display:flex;flex-direction:column;min-height:0;padding:32px 0 45px}.hero-cinema .hero-art.motion-art{width:100%;height:auto;min-height:0;aspect-ratio:1672/941;margin-top:10px}.hero-motion-stage{width:121%;left:50%;top:49%}.motion-heading{font-size:56px}.hero-cinema .hero-impact{margin-top:19px}.hero-cinema .hero-background-layer{top:-3%;bottom:-7%;background-position:54% 60%}}
+@media(prefers-reduced-motion:reduce){.motion-run .motion-board-stack,.motion-run .motion-labels,.motion-run .motion-bar,.motion-run .motion-trend,.motion-run .motion-trend-glow,.motion-run .motion-arrow,.motion-run .motion-approved-icon{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important}}
+

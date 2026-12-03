@@ -1,0 +1,34 @@
+
+/* V37: interactive illumination stays on the existing dots and line; no hero artwork changes. */
+.proof-v10 .hero-pillars{isolation:isolate;}
+.proof-v10 .hero-pillars>.proof-stage{cursor:pointer;transition:opacity .32s ease,color .32s ease;outline-offset:4px;}
+.proof-v10 .hero-pillars>.proof-stage:focus-visible{outline:1px solid #ff8fc5;border-radius:4px;}
+.proof-v10 .hero-pillars.stage-interacted>.proof-stage:not(.active){opacity:.55;}
+.proof-v10 .hero-pillars>.proof-stage:before{transition:box-shadow .36s ease,background .36s ease,border-color .36s ease;}
+.proof-v10 .hero-pillars>.proof-stage:hover{opacity:1;color:#fff;}
+.proof-v10 .hero-pillars>.proof-stage.active{opacity:1;color:#fff;}
+.proof-v10 .hero-pillars>.proof-stage.active:before{box-shadow:0 0 0 5px #f5349550,0 0 22px #fa43ad,0 0 30px #f035a877;}
+.proof-v10 .hero-pillars>.proof-stage-progress{position:absolute;z-index:1;pointer-events:none;left:0;top:10px;width:1.5px;height:0;max-height:100%;background:#fb67bd;box-shadow:0 0 6px 2px #f629a3b8,0 0 13px 3px #fa42b84a;transition:height .65s cubic-bezier(.2,.75,.2,1);}
+.proof-v10 .hero-pillars>.proof-stage.active:before{z-index:2;}
+.proof-v10 .hero-pillars .proof-stage-tooltip{position:absolute;z-index:10;right:calc(100% + clamp(13px,1.3vw,25px));top:50%;width:clamp(185px,15vw,255px);padding:12px 15px;white-space:normal!important;text-align:left;direction:ltr;line-height:1.48;font-size:clamp(10px,.8vw,13px);font-weight:400;letter-spacing:0;color:#f4dae9;background:linear-gradient(120deg,rgba(51,13,54,.9),rgba(91,17,66,.82));border:1px solid rgba(247,91,171,.42);border-radius:12px;backdrop-filter:blur(12px);box-shadow:0 12px 30px #190b2485,0 0 16px #ef34812b;opacity:0;visibility:hidden;transform:translate(11px,-43%);transition:opacity .3s ease,transform .35s cubic-bezier(.2,.8,.2,1),visibility .3s;pointer-events:none;}
+.proof-v10 .hero-pillars .proof-stage-tooltip.is-visible{opacity:1;visibility:visible;transform:translate(0,-50%);}
+.proof-v10 .hero-pillars .proof-stage-tooltip strong{display:block;color:#fff9ff;font-size:1.1em;margin-bottom:4px;font-weight:800;}
+.proof-v10.lang-ar .hero-pillars .proof-stage-tooltip{direction:rtl;text-align:right;}
+.proof-mobile-process{display:none;}
+@media(max-width:699px){
+ .proof-mobile-process{display:block;position:relative;z-index:7;margin-top:18px;padding:15px 19px 17px;border:1px solid rgba(240,94,165,.30);border-radius:14px;background:linear-gradient(135deg,rgba(67,19,62,.52),rgba(35,11,49,.62));}
+ .proof-mobile-process-eyebrow{color:#f2c2dc;letter-spacing:1.6px;font-size:10px;font-weight:800;margin-bottom:9px;}
+ .proof-mobile-process-list{position:relative;display:grid;grid-template-rows:repeat(4,34px);margin-left:5px;padding-left:17px;}
+ .proof-mobile-process-list:before{content:'';position:absolute;left:0;top:16px;bottom:16px;width:1px;background:#c98fa9;opacity:.75;}
+ .proof-mobile-process-progress{position:absolute;left:0;top:16px;width:2px;height:0;background:#ff69b5;box-shadow:0 0 8px 2px #fa3fa1;transition:height .55s ease;}
+ .proof-mobile-stage{position:relative;text-align:left;display:flex;gap:14px;align-items:center;background:transparent;color:#f4e5ef;padding:0 3px;border:0;font:600 13px Arial,Helvetica,sans-serif;transition:opacity .3s;color:#fff;}
+ .proof-mobile-stage:before{content:'';position:absolute;left:-21px;top:50%;width:8px;height:8px;transform:translateY(-50%);border-radius:50%;border:1px solid #e9c6d7;background:#361635;}
+ .proof-mobile-stage.active:before{background:white;border:2px solid #f239a0;box-shadow:0 0 0 4px #e9409750,0 0 14px #fb55b2;}
+ .proof-mobile-stage:not(.active){opacity:.63;}
+ .proof-mobile-stage b{font-size:11px;}
+ .proof-mobile-process-detail{margin:10px 0 0 22px;padding:9px 11px;border:1px solid #ec51915c;border-radius:8px;background:#3a173ad6;font-size:12px;line-height:1.5;color:#ffe4f1;animation:proof-v37-slide .28s ease both;}
+ .proof-mobile-process-detail[hidden]{display:none;}
+ .lang-ar .proof-mobile-process-detail{direction:rtl;text-align:right;}
+}
+@keyframes proof-v37-slide{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.proof-v10 .hero-pillars>.proof-stage,.proof-v10 .hero-pillars>.proof-stage-progress,.proof-v10 .hero-pillars .proof-stage-tooltip,.proof-mobile-process-progress{transition:none!important}.proof-mobile-process-detail{animation:none!important}}

@@ -1,0 +1,5 @@
+
+  #video-cover.is-loading .play-large { opacity:.85; cursor:progress; }
+  #video-cover.is-loading .play-large svg { animation:proof-v33-pulse .9s ease-in-out infinite alternate; }
+  @keyframes proof-v33-pulse { from {opacity:.35;transform:scale(.91)} to {opacity:1;transform:scale(1)} }
+  @media (prefers-reduced-motion:reduce) { #video-cover.is-loading .play-large svg {animation:none} }

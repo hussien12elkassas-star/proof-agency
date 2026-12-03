@@ -1,0 +1,70 @@
+
+/* V27 Campaign Results: approved changes; background and all original PSD artwork unchanged */
+#top.v26-live-ui .hero-impact{width:65.2%!important;left:17.4%!important;height:10.9%!important;bottom:5.2%!important;min-height:0!important;border-radius:20px!important;padding:5px 10px!important}
+#top.v26-live-ui .hero-impact strong{font-size:clamp(20px,2.20vw,38px)!important}
+#top.v26-live-ui .hero-impact small{font-size:clamp(9px,.9vw,15px)!important}
+#top.v26-live-ui #proof-psd-stage{mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.98) 84%,rgba(0,0,0,.72) 92%,transparent 100%)!important;
+-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.98) 84%,rgba(0,0,0,.72) 92%,transparent 100%)!important}
+/* Carry the glowing ground into the body without a horizontal seam. */
+.proof-content-gradient{background:linear-gradient(180deg,#2b082d 0%,#421d40 23%,#501c40 48%,#30142f 74%,#2d142e 100%)!important}
+.proof-content-gradient #industries{margin-top:-2.5vw!important;padding-top:3.8vw!important;background:transparent!important;position:relative!important;z-index:2!important}
+.proof-content-gradient #industries:before{display:none!important}
+#top.v26-live-ui .hero-copy>.kicker,#top.v26-live-ui .hero-copy>h1,#top.v26-live-ui .hero-copy>.tagline,#top.v26-live-ui .hero-copy>.v22-actions{transform:none!important;opacity:1!important;}
+#top.v26-live-ui .hero-copy h1{display:block!important}
+#top.v26-live-ui .hero-copy h1 .proof-title-line{display:block;will-change:opacity,transform}
+#top.v26-live-ui .hero-copy h1 .proof-title-line .accent{display:inline!important}
+#top.v26-live-ui.hero-text-running .hero-copy .kicker{animation:proofCopyReveal .58s cubic-bezier(.2,.75,.24,1) .10s both!important}
+#top.v26-live-ui.hero-text-running .hero-copy .proof-title-line:nth-child(1){animation:proofCopyReveal .60s cubic-bezier(.2,.75,.24,1) .22s both!important}
+#top.v26-live-ui.hero-text-running .hero-copy .proof-title-line:nth-child(2){animation:proofCopyReveal .60s cubic-bezier(.2,.75,.24,1) .32s both!important}
+#top.v26-live-ui.hero-text-running .hero-copy .proof-title-line:nth-child(3){animation:proofCopyReveal .65s cubic-bezier(.2,.75,.24,1) .44s both!important}
+#top.v26-live-ui.hero-text-running .hero-copy .tagline{animation:proofCopyReveal .60s ease-out .60s both!important}
+#top.v26-live-ui.hero-text-running .hero-copy .v22-actions{animation:proofCopyReveal .65s ease-out .79s both!important}
+@keyframes proofCopyReveal{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+/* Same original motion, ~25% quicker. Preserve order and final positions. */
+#top #proof-psd-stage.playing .bar-part{animation-duration:680ms!important;animation-delay:calc(135ms + var(--n) * 45ms)!important}
+#top #proof-psd-stage.playing .line{animation-duration:950ms!important;animation-delay:580ms!important}
+#top #proof-psd-stage.playing .icon{animation-duration:590ms!important;animation-delay:1040ms!important}
+/* Approved Direction 01: explanatory, nonnumeric data visualization (not evidence). */
+#industries .industry-copy{position:relative!important;isolation:isolate;min-height:226px!important;overflow:hidden!important}
+#industries .industry{min-height:226px!important}
+#industries .industry-image{height:226px!important;min-height:226px!important}
+#industries .industry-copy>h3,#industries .industry-copy>p{position:relative;z-index:2;width:61%;max-width:61%!important}
+#industries .industry-copy>h3{font-size:clamp(24px,2.4vw,33px)!important}
+#industries .industry-copy .industry-tags{position:relative;z-index:2;max-width:74%;gap:7px!important}
+#industries .industry-copy .industry-metric{min-width:0!important;padding:7px 10px!important;white-space:nowrap}
+#industries .industry-copy .industry-metric strong{font-size:clamp(14px,1.55vw,20px)!important}
+#industries .industry-copy .industry-metric small{font-size:clamp(8px,.74vw,11px)!important}
+#industries .impact-viz{position:absolute;right:17px;top:6px;bottom:6px;width:42%;display:flex;align-items:center;justify-content:center;z-index:1;overflow:hidden;
+ border-left:1px solid rgba(250,92,163,.12);pointer-events:none;opacity:1}
+#industries .impact-viz:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 75% 65% at 60% 50%,rgba(241,39,139,.14),transparent 85%)}
+#industries .impact-svg{display:block;width:100%;height:auto;max-height:98%;overflow:visible;filter:drop-shadow(0 0 7px rgba(235,40,138,.27));opacity:1}
+#industries .impact-svg g,#industries .impact-svg path{transform-box:fill-box}
+#industries .impact-viz:not(.viz-visible){opacity:0;transform:translateY(22px)}
+#industries .impact-viz{transition:opacity 820ms ease-out,transform 820ms cubic-bezier(.2,.75,.22,1)}
+#industries .impact-viz.viz-visible{opacity:1;transform:translateY(0)}
+#industries .impact-viz.viz-visible .viz-line{stroke-dasharray:1100;stroke-dashoffset:0;animation:impactTrace 1.15s ease-out .18s both}
+@keyframes impactTrace{from{stroke-dashoffset:1100}to{stroke-dashoffset:0}}
+/* WhatsApp CTA is intentionally separate from Start a Project form. */
+.proof-wa-link{display:inline-flex;align-items:center;justify-content:center;margin-inline-start:13px;color:#fff;text-decoration:none;font-size:clamp(13px,1.04vw,17px);font-weight:800;min-height:48px;padding:7px 9px;border-bottom:1px solid #fa7bb6;transition:color .2s,border-color .2s}
+.proof-wa-link:hover,.proof-wa-link:focus-visible{color:#ff9fce;border-color:#fff}
+/* Brighten lower CTA icon without changing its form: subtle local glow, not a replacement image. */
+.page>.cta{background-blend-mode:normal!important}
+.page>.cta:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 25% 57% at 25% 50%,rgba(255,34,143,.20),rgba(238,30,149,.08) 45%,transparent 85%);mix-blend-mode:screen}
+.page>.cta .container{position:relative;z-index:2}
+@media(max-width:1150px) and (min-width:701px){#industries .industry-copy>h3,#industries .industry-copy>p{width:56%;max-width:56%!important}#industries .impact-viz{width:40%;right:9px}#industries .industry-copy .industry-tags{max-width:100%}}
+@media(max-width:700px){
+ #top.v26-live-ui .hero-impact{left:6%!important;bottom:19px!important;width:88%!important;height:69px!important;min-height:69px!important;padding:6px 4px!important;border-radius:13px!important}
+ #top.v26-live-ui .hero-impact strong{font-size:clamp(13px,3.8vw,19px)!important}
+ #top.v26-live-ui .hero-impact small{font-size:7.5px!important}
+ #top.v26-live-ui #proof-psd-stage{mask-image:none!important;-webkit-mask-image:none!important}
+ .proof-content-gradient #industries{margin-top:-1px!important;padding-top:22px!important}
+ #industries .industry{min-height:0!important}
+ #industries .industry-image{height:155px!important;min-height:0!important}
+ #industries .industry-copy{min-height:300px!important;padding:19px 19px 152px!important}
+ #industries .industry-copy>h3,#industries .industry-copy>p{width:100%;max-width:100%!important}
+ #industries .industry-copy .industry-tags{max-width:100%!important}
+ #industries .impact-viz{top:auto!important;bottom:7px!important;left:9%;right:9%;width:82%;height:148px;border-left:0;border-top:1px solid rgba(250,92,163,.14)}
+ .proof-wa-link{margin-inline-start:0;min-height:40px}
+ .page>.cta:after{background:radial-gradient(ellipse 46% 42% at 27% 46%,rgba(255,29,150,.17),transparent 100%)}
+}
+@media(prefers-reduced-motion:reduce){#top.v26-live-ui.hero-text-running .hero-copy *,#industries .impact-viz.viz-visible .viz-line{animation:none!important}#industries .impact-viz{opacity:1!important;transform:none!important;transition:none!important}}

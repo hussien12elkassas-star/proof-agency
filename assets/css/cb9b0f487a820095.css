@@ -1,0 +1,67 @@
+
+/* PROOF Homepage V10. Scoped to home only; About V9 and Social portfolio remain unchanged. */
+.proof-v10 .reference-hero{background:#240a32}
+.proof-v10 .reference-hero .proof-hero-bg{background-size:100% 100%;z-index:0}
+.proof-v10 .proof-v10-hand{position:absolute;inset:0;z-index:1;pointer-events:none;will-change:transform,opacity;transform:translate3d(var(--v10-mx,0px),var(--v10-my,0px),0);}
+.proof-v10 .proof-v10-hand-img{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;display:block;}
+.proof-v10 .proof-v10-glass-shine{position:absolute;left:51.1%;top:14.2%;width:18.3%;height:38.4%;overflow:hidden;clip-path:polygon(4% 1%,91% 0,99% 12%,98% 90%,91% 98%,4% 95%,0 86%,0 8%);opacity:.85;filter:blur(.3px)}
+.proof-v10 .proof-v10-glass-shine:before{content:"";position:absolute;top:-15%;left:-45%;width:40%;height:130%;transform:skewX(-24deg) translateX(-140%);background:linear-gradient(90deg,transparent,rgba(255,224,250,.08),rgba(255,244,254,.43),rgba(255,167,234,.08),transparent);}
+.proof-v10 .proof-v10-hand.v10-shine .proof-v10-glass-shine:before{animation:v10Sweep 1.15s cubic-bezier(.16,.7,.3,1) forwards}
+@keyframes v10Sweep{0%{transform:skewX(-24deg) translateX(-140%)}100%{transform:skewX(-24deg) translateX(510%)}}
+@keyframes v10HandEntrance{0%{transform:translate3d(0,84px,0);opacity:0}100%{transform:translate3d(0,0,0);opacity:1}}
+.proof-v10 .reference-hero .proof-v10-hand.v10-entering{animation:v10HandEntrance 900ms cubic-bezier(.2,.7,.2,1) both}
+/* Restore the forms originally embedded in the static hero graphic as true UI */
+.proof-v10 .reference-hero .nav-project{background:linear-gradient(160deg,#fff,#fff7fb 80%,#f0eaf0);box-shadow:0 1px 2px #2c042855;}
+.proof-v10 .reference-hero .hero-primary{background:linear-gradient(155deg,#fff,#fdf7fb 70%,#ebe5ef);color:#211122;box-shadow:0 1px 2px #2c04285a;}
+.proof-v10 .reference-hero .hero-secondary{border:1.5px solid rgba(255,248,253,.85);border-radius:50px;background:rgba(35,6,35,.05);}
+.proof-v10 .reference-hero .hero-secondary:hover,.proof-v10 .reference-hero .hero-primary:hover{box-shadow:0 10px 24px #ff347b33}
+/* timeline to replace decorative dots included only in the previous bitmap */
+.proof-v10 .hero-pillars{padding-left:1.65vw;}
+.proof-v10 .hero-pillars:before{content:"";position:absolute;left:0;top:10px;bottom:8px;width:1px;background:linear-gradient(180deg,#ff6db4,#ce98b5,#ded0d9);opacity:.85;}
+.proof-v10 .hero-pillars>div{position:relative;white-space:nowrap;}
+.proof-v10 .hero-pillars>div:before{content:"";position:absolute;left:calc(-1.65vw - 4.5px);top:50%;transform:translateY(-50%);width:8px;height:8px;border:1.5px solid #f9e2ef;border-radius:50%;background:#381332;}
+.proof-v10 .hero-pillars>div.active:before{width:13px;height:13px;left:calc(-1.65vw - 7.5px);background:white;border:3px solid #f04c9d;box-shadow:0 0 0 5px #e8428a40,0 0 18px #ed449a;}
+/* Counter container is an actual styled component rather than a background image */
+.proof-v10 .reference-hero .proof-metrics{width:71.5%;left:50%;right:auto;transform:translateX(-50%);height:14.5%;bottom:2%;background:linear-gradient(170deg,rgba(120,12,64,.45),rgba(42,9,40,.84) 58%,rgba(161,27,70,.58) 98%),radial-gradient(ellipse at 48% -40%,rgba(255,88,157,.38),transparent 60%);border:1.5px solid rgba(255,100,161,.89);border-radius:clamp(15px,1.8vw,32px);box-shadow:inset 0 1px 2px #ffd2eb55,inset 0 -8px 14px #ff438b24,0 0 1px #ff73a8,0 3px 9px #16081f45,0 0 24px #e6287140;overflow:hidden;}
+.proof-v10 .reference-hero .proof-metrics:after{content:"";position:absolute;bottom:-2px;left:3%;right:3%;height:3px;box-shadow:0 0 9px 3px #ff347a80;background:linear-gradient(90deg,rgba(242,31,99,.65),#f06b96,rgba(255,119,169,.65));border-radius:70%;opacity:.7;pointer-events:none;}
+.proof-v10 .proof-metrics .metric{height:60%;position:relative}
+.proof-v10 .proof-metrics .metric:not(:last-child):after{content:"";height:72%;position:absolute;right:0;top:14%;width:1px;background:linear-gradient(180deg,transparent,#ff79ae,#b55091,transparent);opacity:.87}
+.proof-v10 .proof-metrics .metric strong{font-variant-numeric:tabular-nums;}
+@keyframes v10CountIntro{from{opacity:.2;filter:brightness(.86)}to{opacity:1;filter:brightness(1)}}
+.proof-v10 .reference-hero .proof-metrics.v10-count-enter{animation:v10CountIntro 620ms ease-out both}
+/* Page entrance. No movement of final layout positions */
+@keyframes v10Reveal{from{opacity:0;transform:translate3d(0,22px,0)}to{opacity:1;transform:translate3d(0,0,0)}}
+.proof-v10 .reference-hero .proof-hero-copy .eyebrow,.proof-v10 .reference-hero .proof-hero-copy h1,.proof-v10 .reference-hero .proof-hero-copy p,.proof-v10 .reference-hero .hero-buttons,.proof-v10 .hero-pillars,.proof-v10 .mobile-hero .m-hero-inner>.micro-label,.proof-v10 .mobile-hero .m-hero-inner>h1,.proof-v10 .mobile-hero .m-hero-inner>p,.proof-v10 .mobile-hero .mobile-hero-buttons{animation:v10Reveal 650ms cubic-bezier(.21,.72,.25,1) both;}
+.proof-v10 .reference-hero .proof-hero-copy h1,.proof-v10 .mobile-hero .m-hero-inner>h1{animation-delay:115ms}
+.proof-v10 .reference-hero .proof-hero-copy p,.proof-v10 .mobile-hero .m-hero-inner>p{animation-delay:235ms}
+.proof-v10 .reference-hero .hero-buttons,.proof-v10 .mobile-hero .mobile-hero-buttons{animation-delay:365ms}
+.proof-v10 .hero-pillars{animation-delay:340ms}
+/* reveal on scroll via IntersectionObserver; hold visibility without JS */
+.proof-v10.v10-js-on .v10-reveal{opacity:0;transform:translate3d(0,23px,0);transition:opacity 680ms cubic-bezier(.22,.7,.23,1),transform 680ms cubic-bezier(.22,.7,.23,1);transition-delay:var(--v10-stagger,0ms)}
+.proof-v10.v10-js-on .v10-reveal.v10-in-view{opacity:1;transform:translate3d(0,0,0)}
+.proof-v10 .service-card{transition:transform 260ms ease,box-shadow 260ms ease,border-color 260ms ease,background 260ms ease!important;}
+.proof-v10 .service-card.v10-in-view:hover,.proof-v10 .service-card:hover{transform:translateY(-4px)!important;box-shadow:0 9px 23px #1005174d,0 0 16px #ed3c6b20;border-color:#fd6fa489}
+.proof-v10 .service-card .service-icon svg{transition:filter 280ms ease,transform 280ms ease;}
+.proof-v10 .service-card:hover .service-icon svg{filter:drop-shadow(0 0 6px #ff518ba0);transform:scale(1.045)}
+.proof-v10 .marquee-track:hover,.proof-v10 .marquee-viewport:hover .marquee-track{animation-play-state:paused!important}
+.proof-v10 .tab{transition:background 250ms ease,border-color 250ms ease,box-shadow 250ms ease,transform 250ms ease}
+.proof-v10 .tab:hover{box-shadow:0 7px 16px #f8477630}
+.proof-v10 .proof-cta-canvas .proof-cta-bg{transform:none!important;}
+.proof-v10 .cta-white:hover span,.proof-v10 .hero-primary:hover span{display:inline-block;transform:translate(3px,-2px);transition:transform 260ms ease}
+/* Mobile: preserve approved layout, animate only hand entrance, restore background and static metrics shell */
+.proof-v10 .proof-v10-mobile-hand{display:none;}
+@media(max-width:699px){
+ .proof-v10 .mobile-hero{overflow:hidden;isolation:isolate}
+ .proof-v10 .mobile-hero .mobile-approved-bg{display:block!important;inset:0;right:0;bottom:0;width:100%;height:100%;background-size:auto 100%;background-position:54% center;mask-image:linear-gradient(to bottom,transparent 0%,#000 21%,#000 85%,transparent 100%);opacity:.82;z-index:0}
+ .proof-v10 .proof-v10-mobile-hand{display:block;position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;}
+ .proof-v10 .proof-v10-mobile-hand img{position:absolute;display:block;height:100%;width:auto;max-width:none;left:50%;top:135px;bottom:auto;transform:translateX(-55%);}
+ .proof-v10 .proof-v10-mobile-hand.v10-entering{animation:v10MobileHand 900ms cubic-bezier(.2,.7,.2,1) both;}
+ @keyframes v10MobileHand{from{transform:translateY(75px);opacity:0}to{transform:translateY(0);opacity:1}}
+ .proof-v10 .mobile-hero .mobile-metrics{background:linear-gradient(150deg,rgba(117,13,62,.72),rgba(88,23,65,.89));border:1px solid rgba(255,116,169,.85);box-shadow:inset 0 -5px 10px #fd338921,0 0 14px #e8286d30;}
+ .proof-v10 .mobile-hero .mobile-metrics strong{font-variant-numeric:tabular-nums;}
+}
+@media(prefers-reduced-motion:reduce){
+ .proof-v10 .reference-hero .proof-v10-hand,.proof-v10 .proof-v10-mobile-hand,.proof-v10 .v10-reveal,.proof-v10 .reference-hero .proof-hero-copy .eyebrow,.proof-v10 .reference-hero .proof-hero-copy h1,.proof-v10 .reference-hero .proof-hero-copy p,.proof-v10 .reference-hero .hero-buttons,.proof-v10 .hero-pillars,.proof-v10 .mobile-hero .m-hero-inner>*{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}
+ .proof-v10 .marquee-track{animation:none!important}
+ .proof-v10 .proof-v10-glass-shine{display:none}
+}

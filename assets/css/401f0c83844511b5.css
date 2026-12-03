@@ -1,0 +1,128 @@
+
+/* PROOF BLOG V6 — Layout scale correction only.
+   Keep V5 article data, PSD imagery and interactions unchanged.
+   Full-bleed sections are visual backgrounds, not full-width content grids. */
+@media (min-width:801px) {
+  :root {--proof-content-width:1510px;--proof-side: max(48px,calc((100vw - 1510px)/2));}
+  body > .container,
+  .footer .container,
+  .cta .container {
+    width:calc(100% - 96px)!important;
+    max-width:1510px!important;
+    padding-inline:0!important;
+    margin-inline:auto!important;
+  }
+  .header {width:100%;min-height:77px;padding-inline:0!important;}
+  .hero,.feature,.trending {
+    width:100vw!important;
+    max-width:none!important;
+    position:relative;
+    left:50%;
+    transform:translateX(-50%);
+    margin-inline:0!important;
+  }
+  .hero {
+    height:clamp(410px,calc(100vw * 520 / 1440),570px)!important;
+    min-height:0!important;
+    margin-bottom:0!important;
+    overflow:hidden;
+  }
+  .hero-scene {
+    inset:auto!important;
+    width:min(100vw,1606px)!important;
+    height:100%!important;
+    top:0!important;
+    left:50%!important;
+    aspect-ratio:auto!important;
+    transform:translateX(-50%)!important;
+    overflow:visible!important;
+  }
+  .hero-scene .hero-base {
+    width:100vw!important;
+    height:100%!important;
+    top:0!important;
+    left:50%!important;
+    right:auto!important;
+    transform:translateX(-50%);
+    object-fit:fill;
+  }
+  .hero-scene .hero-person {
+    left:32.70%!important;
+    top:10.04%!important;
+    width:67.30%!important;
+    height:89.96%!important;
+    object-fit:fill;
+  }
+  .hero-body,
+  html[lang='ar'] .hero-body {
+    width:min(680px,57%)!important;
+    padding-inline-start:14px!important;
+    padding-inline-end:0!important;
+    position:relative;
+    z-index:3;
+  }
+  .hero-body {margin-left:var(--proof-side);margin-right:0}
+  html[lang='ar'] .hero-body {margin-left:0;margin-right:var(--proof-side)}
+  .hero h1 {font-size:clamp(43px,4.6vw,67px)!important}
+  .hero p {max-width:485px}
+  html[lang='ar'] .hero-scene {transform:translateX(-50%) scaleX(-1)!important}
+  .feature {
+    height:366px!important;
+    max-height:none!important;
+    min-height:0!important;
+    aspect-ratio:auto!important;
+    border-inline:0!important;
+    border-radius:0!important;
+    isolation:isolate;
+    overflow:hidden;
+  }
+  .feature-art,
+  html[lang='ar'] .feature-art {
+    background-size:auto 100%!important;
+    background-color:#260820!important;
+    background-position:right center!important;
+    background-repeat:no-repeat!important;
+  }
+  .feature-body,
+  html[lang='ar'] .feature-body {
+    width:min(680px,55%)!important;
+    padding:27px 37px!important;
+  }
+  .feature-body {margin-left:var(--proof-side);margin-right:0}
+  html[lang='ar'] .feature-body {
+    margin-left:0;
+    margin-right:0;
+    right:var(--proof-side)!important;
+    left:auto!important;
+  }
+  .feature-art {mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.70) 48%,black 65%)!important}
+  html[lang='ar'] .feature-art {mask-image:linear-gradient(to left,transparent 0%,rgba(0,0,0,.70) 48%,black 65%)!important}
+  html[lang='ar'] .hero,html[lang='ar'] .feature,html[lang='ar'] .trending {
+    left:calc(50% + 2 * var(--proof-side))!important;
+  }
+  .feature h2{font-size:clamp(28px,2.95vw,43px)!important;line-height:1.04}
+  .feature p{max-width:520px;font-size:12.5px;line-height:1.42}
+  .feature .story-btn{margin-top:10px}
+  .article-grid {width:100%!important;gap:18px!important;margin-top:22px!important;padding-inline:0!important}
+  .article-card{min-height:438px}
+  .trending {
+    grid-template-columns:210px repeat(3,minmax(0,1fr))!important;
+    margin-top:24px!important;
+    padding-inline:var(--proof-side)!important;
+    border-inline:0!important;
+    border-radius:0!important;
+  }
+  .cta .container {height:100%!important}
+  .cta .cta-copy{max-width:620px}
+  .cta-scene{height:100%!important}
+  .cta-hand {width:min(14.17vw,214px)!important;left:calc(50% + min(16.1vw,243px))!important}
+  html[lang='ar'] .cta-hand {left:calc(50% - min(30.3vw,457px))!important}
+  .cta h2{font-size:clamp(36px,4vw,56px)!important}
+}
+@media (min-width:801px) and (max-width:1120px) {
+  :root{--proof-side:34px}
+  body > .container,.footer .container,.cta .container{width:calc(100% - 68px)!important}
+  .feature-body,html[lang='ar'] .feature-body{width:59%!important;padding:23px 27px!important}
+  .hero-body,html[lang='ar'] .hero-body{width:60%!important}
+  .trending {grid-template-columns:175px repeat(3,minmax(0,1fr))!important}
+}

@@ -1,0 +1,7 @@
+
+/* V28: icon motion is the SAME approved pop-up, only 200 ms sooner and about 20% shorter. */
+#top #proof-psd-stage.playing .icon{animation-duration:472ms!important;animation-delay:840ms!important}
+/* Until each visual is at least 40% within the viewport, it must not appear already finished. */
+#industries .impact-viz:not(.viz-visible){opacity:0!important;transform:translateY(22px)!important}
+#industries .impact-viz.viz-visible{opacity:1!important;transform:translateY(0)!important}
+@media(prefers-reduced-motion:reduce){#industries .impact-viz:not(.viz-visible){opacity:1!important;transform:none!important}}

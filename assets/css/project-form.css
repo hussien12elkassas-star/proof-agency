@@ -1,0 +1,29 @@
+/* Modal for all Start a Project CTAs */
+.proof-project-modal[hidden],.proof-insights-pending[hidden]{display:none!important}
+.proof-project-modal,.proof-insights-pending{position:fixed!important;inset:0;z-index:2147483647!important;
+ display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(8,1,14,.86);backdrop-filter:blur(12px);color:#fff;
+ font-family:Arial,system-ui,sans-serif}
+.proof-project-dialog{width:min(690px,100%);max-height:min(94vh,900px);overflow:auto;position:relative;
+ padding:clamp(22px,3vw,40px);border:1px solid #d84093;border-radius:24px;
+ background:linear-gradient(140deg,#371434,#211027 70%,#2b0b28);box-shadow:0 22px 78px #0009}
+.proof-project-overline{font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#fd80b5}
+.proof-project-dialog h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.03em;margin:13px 0 8px}
+.proof-project-dialog p{font-size:13px;line-height:1.6;color:#ddc5da;margin:0 0 23px}
+.proof-project-x{position:absolute;top:20px;right:20px;width:39px;height:39px;border-radius:50%;color:white;
+ background:#52234c;border:1px solid #ad668e;font-size:25px;cursor:pointer}
+.proof-project-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.proof-project-fields label{display:block;font-size:12px;font-weight:700;color:#f6e8f0}
+.proof-project-fields input,.proof-project-fields select,.proof-project-fields textarea{display:block;width:100%;margin-top:7px;
+ padding:13px 14px;min-height:46px;border-radius:10px;color:white;background:#240d26;
+ border:1px solid #714068;font:inherit;font-size:14px;outline:none}
+.proof-project-fields input:focus,.proof-project-fields select:focus,.proof-project-fields textarea:focus{border-color:#f46ab4;box-shadow:0 0 0 2px #f46ab433}
+.proof-project-fields .wide{grid-column:1/-1}
+.proof-project-fields textarea{resize:vertical;min-height:104px}
+.proof-project-fields select option{background:#240d26;color:white}
+.proof-project-bottom{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:21px}
+.proof-project-submit,.proof-project-secondary{border-radius:100px;padding:13px 20px;font-weight:800;cursor:pointer;font-size:13px}
+.proof-project-submit{color:#2a0c24;background:#fff;border:1px solid #fff}
+.proof-project-secondary{color:white;background:transparent;border:1px solid #c275a2}
+.proof-project-status{font-size:12px;color:#f6accf;line-height:1.6;min-height:19px}
+html[lang=ar] .proof-project-dialog,html[dir=rtl] .proof-project-dialog{direction:rtl;text-align:right}
+html[lang=ar] .proof-project-x,html[dir=rtl] .proof-project-x{left:20px;right:auto}

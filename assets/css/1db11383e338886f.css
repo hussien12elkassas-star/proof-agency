@@ -1,0 +1,8 @@
+
+/* Keep the current page visible until the next route is fully ready.
+   Overlay content is never shown in a partially loaded state. */
+#proof-about-view,#proof-social-view,#proof-campaign-view{opacity:1;}
+#proof-about-view:not(.is-open),#proof-social-view:not(.is-open),#proof-campaign-view:not(.is-open){display:none!important;}
+@media(prefers-reduced-motion:reduce){
+ #proof-about-view,#proof-social-view,#proof-campaign-view{transition:none!important;}
+}

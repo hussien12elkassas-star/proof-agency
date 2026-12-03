@@ -1,0 +1,5 @@
+
+/* Do not expose chart fragments before the visual itself crosses the central viewport. */
+#industries .impact-viz:not(.viz-visible){opacity:0!important;visibility:hidden!important;transform:translateY(22px)!important}
+#industries .impact-viz.viz-visible{opacity:1!important;visibility:visible!important;transform:translateY(0)!important}
+@media(prefers-reduced-motion:reduce){#industries .impact-viz{visibility:visible!important;opacity:1!important;transform:none!important}}

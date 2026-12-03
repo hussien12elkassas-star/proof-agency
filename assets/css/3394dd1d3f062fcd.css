@@ -1,0 +1,56 @@
+
+/* Non-destructive Balanced Hero animation. Artwork remains a single approved static bitmap. */
+.hero-static-approved .hero-final-background {
+  animation: proofBalancedBackdrop 600ms cubic-bezier(.22,.65,.30,1) both !important;
+  transform:translateX(-50%)!important;
+}
+.hero-static-approved .hero-copy > .kicker,
+.hero-static-approved .hero-copy > h1,
+.hero-static-approved .hero-copy > .tagline {
+  animation: proofBalancedCopy 700ms cubic-bezier(.2,.82,.25,1) both;
+}
+.hero-static-approved .hero-copy > .kicker {animation-delay:120ms}
+.hero-static-approved .hero-copy > h1 {animation-delay:260ms}
+.hero-static-approved .hero-copy > .tagline {animation-delay:430ms}
+@keyframes proofBalancedBackdrop {
+  from { opacity:0; }
+  to { opacity:1; }
+}
+@keyframes proofBalancedCopy {
+  from { opacity:0; transform:translateY(20px); }
+  to { opacity:1; transform:translateY(0); }
+}
+/* An extremely light, one-time highlight, restricted to the photograph's dashboard area. */
+.hero-static-approved .proof-hero-sweep {
+  position:absolute; z-index:1;
+  pointer-events:none; overflow:hidden;
+  right:1%; top:9%; width:52%; height:73%;
+  border-radius:32px; transform:skew(-9deg);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 18%,#000 85%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0%,#000 18%,#000 85%,transparent 100%);
+}
+.hero-static-approved .proof-hero-sweep::after {
+  content:"";position:absolute;left:-26%;top:-10%;bottom:-10%;width:21%;
+  background:linear-gradient(90deg,transparent,rgba(255,196,239,.08),rgba(255,241,250,.28),rgba(255,196,239,.09),transparent);
+  filter:blur(16px);mix-blend-mode:screen;
+  animation:proofBalancedSweep 1750ms cubic-bezier(.18,.71,.31,.97) 1350ms both;
+}
+@keyframes proofBalancedSweep {
+  0% {opacity:0;transform:translateX(0);}
+  20% {opacity:.79;}
+  75% {opacity:.67;}
+  100% {opacity:0;transform:translateX(730%);}
+}
+@media(max-width:700px){
+  .hero-static-approved .proof-hero-sweep{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-static-approved .hero-final-background,
+  .hero-static-approved .hero-copy > .kicker,
+  .hero-static-approved .hero-copy > h1,
+  .hero-static-approved .hero-copy > .tagline,
+  .hero-static-approved .proof-hero-sweep::after{
+    animation:none!important;opacity:1!important;transform:none!important;
+  }
+  .hero-static-approved .proof-hero-sweep{display:none}
+}

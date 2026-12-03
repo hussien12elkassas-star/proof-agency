@@ -1,0 +1,8 @@
+
+@media(min-width:700px){
+ .proof-v10 .reference-hero .proof-v10-hand{
+  clip-path:none!important;
+  -webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 74%,rgba(0,0,0,.85) 83%,rgba(0,0,0,.25) 95%,transparent 100%)!important;
+  mask-image:linear-gradient(to bottom,#000 0%,#000 74%,rgba(0,0,0,.85) 83%,rgba(0,0,0,.25) 95%,transparent 100%)!important;
+ }
+}
