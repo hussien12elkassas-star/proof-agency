@@ -11,3 +11,6 @@
 #proof-consent-v48 button:hover,#proof-consent-settings-v48:hover{filter:brightness(1.15)}
 #proof-consent-v48 button:focus-visible,#proof-consent-settings-v48:focus-visible{outline:2px solid #fff;outline-offset:2px}
 #proof-consent-settings-v48{inset:auto auto max(12px,env(safe-area-inset-bottom)) 12px;background:#151515;border-color:#65515e;padding:5px 9px;min-height:32px;font-size:11px}
+/* PROOF UI polish: single-line select & logo contrast */
+.proof-project-fields select{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3;height:auto;min-height:44px}
+header img[src*="7fc3553a95ad8f5c53f9"],footer img[src*="7fc3553a95ad8f5c53f9"],.brand img,.footer-brand img{filter:drop-shadow(0 0 1px rgba(255,255,255,.45)) brightness(1.08)}

@@ -54,3 +54,5 @@ html[dir=rtl] .service p{font-size:clamp(11px,2.6cqw,17px);}
 @media(min-width:621px) and (max-width:680px){.service-copy{inset:6% auto 6% 6%;width:48%;}.service p{line-height:1.1;}.arrow{width:17px;height:17px;font-size:12px;}}
 @media(max-width:620px){.services{grid-template-columns:1fr;}.why{padding-top:44px;}}
 
+
+html[dir=rtl] .hero-art{transform:scaleX(-1)}
