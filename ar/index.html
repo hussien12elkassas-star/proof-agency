@@ -1036,7 +1036,7 @@ footer a.proof-v45-social:hover,footer a.proof-v45-social:focus-visible{color:#f
   lang=lang==='ar'?'ar':'en';
   current=lang;
   document.documentElement.lang=lang;
-  document.documentElement.dir='ltr';
+  document.documentElement.dir='rtl';
   document.body.classList.toggle('lang-ar',lang==='ar');
   for(const pair of localized){pair.node.innerHTML=lang==='ar'?pair.arabic:pair.english;}
   buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.proofLanguage===lang)));

@@ -424,7 +424,7 @@ footer a.proof-v45-social:hover,footer a.proof-v45-social:focus-visible{color:#f
 (function(){
  const buttons=[...document.querySelectorAll('[data-lang]')];
  function setLang(value,notify){
-  const lang=value==='ar'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir='ltr';document.body.classList.toggle('lang-ar',lang==='ar');
+  const lang=value==='ar'?'ar':'en';document.documentElement.lang=lang;document.documentElement.dir='rtl';document.body.classList.toggle('lang-ar',lang==='ar');
   document.querySelectorAll('[data-en][data-ar]').forEach(el=>el.textContent=el.getAttribute('data-'+lang));
   buttons.forEach(b=>{b.classList.toggle('active',b.dataset.lang===lang);b.setAttribute('aria-pressed',String(b.dataset.lang===lang))});
   if(notify&&window.parent!==window)window.parent.postMessage({type:'proof-language-change',lang},'*');

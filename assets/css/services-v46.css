@@ -55,4 +55,4 @@ html[dir=rtl] .service p{font-size:clamp(11px,2.6cqw,17px);}
 @media(max-width:620px){.services{grid-template-columns:1fr;}.why{padding-top:44px;}}
 
 
-html[dir=rtl] .hero-art{transform:scaleX(-1)}
+html[dir=rtl] .hero-art{scale:-1 1!important;transform:scaleX(-1)}
