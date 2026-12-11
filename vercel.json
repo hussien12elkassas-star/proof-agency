@@ -36,5 +36,18 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "proof-eg.vercel.app"
+        }
+      ],
+      "destination": "https://proof2b.vercel.app/:path*",
+      "permanent": true
+    }
   ]
 }
