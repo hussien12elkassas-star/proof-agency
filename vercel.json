@@ -43,7 +43,6 @@
       "has": [
         {
           "type": "host",
-          "key": "host",
           "value": "proof-eg.vercel.app"
         }
       ],
