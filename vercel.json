@@ -39,14 +39,36 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/robots.txt",
       "has": [
         {
           "type": "host",
           "value": "proof-eg.vercel.app"
         }
       ],
-      "destination": "https://proof2b.vercel.app/:path*",
+      "destination": "https://proof2b.vercel.app/robots.txt",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "proof-eg.vercel.app"
+        }
+      ],
+      "destination": "https://proof2b.vercel.app/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap-articles.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "proof-eg.vercel.app"
+        }
+      ],
+      "destination": "https://proof2b.vercel.app/sitemap-articles.xml",
       "permanent": true
     }
   ]
