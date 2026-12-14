@@ -474,4 +474,52 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/blog/factory-crm-rfq-follow-up/" />
     <lastmod>2026-12-11</lastmod>
   </url>
+  <url>
+    <loc>https://proof2b.vercel.app/ar/resources/rfq/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/resources/rfq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/resources/rfq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/resources/rfq/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/ar/services/factory-web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/factory-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/factory-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/factory-web-design/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/ar/services/factory-photography/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/factory-photography/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/factory-photography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/factory-photography/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/ar/services/industrial-seo/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/industrial-seo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/industrial-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/industrial-seo/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/resources/rfq/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/resources/rfq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/resources/rfq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/resources/rfq/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/services/factory-web-design/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/factory-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/factory-web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/factory-web-design/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/services/factory-photography/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/factory-photography/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/factory-photography/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/factory-photography/"/>
+  </url>
+  <url>
+    <loc>https://proof2b.vercel.app/services/industrial-seo/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://proof2b.vercel.app/ar/services/industrial-seo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://proof2b.vercel.app/services/industrial-seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://proof2b.vercel.app/ar/services/industrial-seo/"/>
+  </url>
 </urlset>
