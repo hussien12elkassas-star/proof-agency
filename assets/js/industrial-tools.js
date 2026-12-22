@@ -21,6 +21,7 @@
     }
     sheet.addEventListener('input',update);update();
     sheet.querySelector('.paper').addEventListener('click',()=>{
+      window.PROOFTrack?.('tool_print_click',sheet.id);
       document.body.classList.add('printing');sheet.classList.add('selected-sheet');
       for(const f of sheet.querySelectorAll('textarea,input[type=number]')){
         const p=document.createElement('div');p.className='printed';p.textContent=f.value||'_____________________';f.after(p);

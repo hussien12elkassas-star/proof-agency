@@ -7,7 +7,7 @@
   const path = location.pathname.replace(/\/index\.html$/, '/');
   const ar = path.startsWith('/ar/'), route = ar ? path.slice(3) : path;
   if (!new Set(['/', '/about/', '/blog/', '/blog/account-based-marketing-industrial/', '/blog/advertising-management-costs-egypt/', '/blog/approved-supplier-marketing/', '/blog/attract-industrial-customers/', '/blog/b2b-email-for-manufacturers/', '/blog/b2b-industrial-sales-strategies/', '/blog/confidential-industrial-content/', '/blog/egypt-export-markets/', '/blog/factory-crm-rfq-follow-up/', '/blog/factory-marketing-guide/', '/blog/factory-website-rfq-conversion/', '/blog/google-ads-vs-meta-ads/', '/blog/how-to-increase-factory-sales/', '/blog/industrial-brand-identity/', '/blog/industrial-marketing-egypt/', '/blog/industrial-product-launch/', '/blog/industrial-product-pages/', '/blog/industrial-seo-for-factories/', '/blog/industrial-video-marketing/', '/blog/linkedin-marketing-for-manufacturers/', '/blog/local-seo-industrial-suppliers/', '/blog/marketing-company-for-factories-egypt/', '/blog/marketing-industrial-trading-companies/', '/blog/marketing-management-in-factories/', '/blog/marketing-roi-for-factories/', '/blog/messages-without-sales/', '/blog/professional-product-catalog/', '/blog/recruiting-industrial-distributors/', '/blog/roas-and-profit/', '/blog/trade-show-lead-follow-up/', '/campaign-results/', '/contact/', '/resources/rfq/', '/services/', '/services/factory-photography/', '/services/factory-web-design/', '/services/industrial-seo/', '/social-media-design/', '/blog/importer-sample-check/', '/blog/pre-show-buyer-meetings/', '/blog/oem-capability-statement/', '/blog/cad-download-decisions/', '/blog/plastic-packaging-buyers/', '/blog/metal-fabrication-rfq/', '/blog/machine-demo-qualification/', '/blog/distributor-part-number-search/', '/resources/industrial-marketing-tools/', '/resources/factory-enquiry-study/']).has(route)) return;
-  const events = new Set(['project_form_open','generate_lead','whatsapp_click','phone_click','email_click','service_view','showreel_play','campaign_results_view','social_click','rfq_start','rfq_submitted']);
+  const events = new Set(['project_form_open','generate_lead','whatsapp_click','phone_click','email_click','service_view','showreel_play','campaign_results_view','social_click','rfq_start','rfq_submitted','tool_print_click']);
   const networks = ['facebook','instagram','linkedin','youtube'];
   let choice = null, frame, queue = [], send, source, settings, banner;
   let pageCounted=false;
@@ -51,6 +51,10 @@
     const fields = payload();
     if (name==='social_click' && networks.includes(value)) fields.proof_social=value;
     if (name==='service_view' && typeof value==='string' && /^(strategy|creative|content|production|performance|digital|technology|web|integrated|services_page)$/i.test(value)) fields.proof_service=value;
+    if (name==='tool_print_click') {
+      if (route!=='/resources/industrial-marketing-tools/' || !['return','plan','partner','agency','export','website','event'].includes(value)) return;
+      fields.proof_tool=value;
+    }
     if (send) send(name,fields);
     else if (queue.length < 30) queue.push([name,fields]);
   }
